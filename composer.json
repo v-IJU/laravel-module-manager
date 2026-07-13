@@ -1,0 +1,42 @@
+{
+  "name": "dhinatechnologies/laravel-module-manager",
+  "description": "Modular administration framework for Laravel applications.",
+  "type": "library",
+  "keywords": [
+    "laravel",
+    "module",
+    "modules",
+    "cms",
+    "admin",
+    "permissions",
+    "menu",
+    "theme"
+  ],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Shunnmugam (Ramesh)",
+      "email": "shunramit@gmail.com",
+      "role": "Original Author"
+    },
+    {
+      "name": "Dhina Technologies",
+      "role": "Maintainer"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Ramesh\\Cms\\": "src/"
+    },
+    "files": [
+      "src/Helper.php"
+    ]
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "require": {
+    "laravelcollective/html": "^6.3",
+    "yajra/laravel-datatables-oracle": "^10.0",
+    "unisharp/laravel-filemanager": "^2.5"
+  }
+}
